@@ -1,2 +1,2 @@
-https://app.hixo.ru/preview/guest/dmf1r4el267jtaxutlcaz5dr?register=1
+https://lost-lamp.hixo.dev
 Ссылка на моб устройства
